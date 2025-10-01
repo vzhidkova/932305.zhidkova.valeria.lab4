@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Lab 4</title>
+	</head>
+	<style>
+body
+{
+	display: flex;
+	flex-direction: column;
+
+	margin: 0px;
+	padding: 0px;
+}
+
+header
+{
+	background-color: #2e5473;
+
+	padding-bottom: 10px;
+	top:0;
+}
+
+.logo {
+	position: relative;
+	width: 80px;
+
+	margin-top: 10px;
+	padding-left: 15%;
+}
+
+.content
+{
+	display: flex;
+	justify-content: center;
+	width: calc(100% - 20px);
+	background-color: #edeef0;
+	padding: 10px;
+}
+
+footer
+{
+	background-color: white;
+	color: #808080;
+
+	text-align: center;
+	font-family: sans-serif;
+}
+
+@media (max-width: 1000px)
+{
+	.right_column
+	{
+		display: none;
+	}
+}
+
+@media (max-width: 700px)
+{
+	.content
+	{
+		flex-direction: column;
+		justify-content: center;
+	}
+
+	.left_column a
+	{
+		width: 300px;
+		flex-basis: 30%;
+	}
+}
+
+nav
+{
+	display: flex;
+	flex-direction: column;
+	max-width: 200px;
+
+	@media (max-width: 700px)
+	{
+		flex-direction: row;
+		flex-wrap: wrap;
+		max-width: 100%;
+	}
+}
+
+nav a
+{
+	padding: 10px;
+	color: #507299;
+	text-decoration: none;
+}
+
+.left_column
+{
+	text-decoration: none;
+	width: 200px;
+}
+
+.left_column a
+{
+	text-decoration: inherit;
+	color: #507299;
+	display: flex;
+	padding: 10px;
+	padding-right: 10px;
+}
+
+.left_column a:hover
+{
+	margin-right: 10px;
+	border-radius: 15px;
+	background-color: #b5c9da;
+}
+
+.center_column
+{
+	max-width: 500px;
+	text-align: left;
+	height: max-content;
+	margin-right: 10px;
+}
+
+.center_post
+{
+	display: table;
+	background-color: white;
+	border-radius: 10px;
+	padding: 15px 15px 10px 15px;
+	height: min-content;
+	margin-bottom: 15px;
+	min-height: min-content;
+	margin-right: 10px;
+}
+
+.center_post_header
+{
+	background-color: white;
+	font-weight: bold;
+}
+
+.center_post img
+{
+	max-width: 100%;
+	height: auto;
+}
+
+.right_column
+{
+	margin-right: 10px;
+	margin-left: 100px;
+}
+
+.right_post
+{
+	background-color: white;
+	border-radius: 5px;
+	padding: 15px 10px 15px 10px;
+	margin-bottom: 20px;
+	max-width: 130px;
+}
+
+.right_post_header
+{
+	background-color: white;
+	font-weight: bold;
+}
+
+.right_post p
+{
+	background-color: #edeef0;
+}
+
+::selection
+{
+	background-color:#9e9d9d;
+	color: green
+}
+
+.spacer
+{
+	border-bottom: 3px solid;
+	border-color: #d0d0d0;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+	</style>
+	<body>
+		<header>
+			<img src="logo.png" alt="logo" class="logo">
+		</header>
+
+		<div class="content">
+			<div class="left_column">
+				<nav>
+					<a href="#">Main page</a>
+					<a href="#">Secondary page</a>
+					<a href="#">Some other page</a>
+					<a href="#">More pages to the god of pages</a>
+					<a href="#">The last page</a>
+				</nav>
+			</div>
+
+			<div class="center_column">
+
+				<div class="center_post">
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+					<div class="spacer"></div>
+					<div style="float: left; color: #507299;">
+						Like
+					</div>
+					<div style="float: right; color: #507299;">
+						Comment
+					</div>
+				</div>
+
+				<div class="center_post">
+					<img src="cat.png">
+					<div class="spacer"></div>
+					<div style="float: left; color: #507299;">
+						Like
+					</div>
+					<div style="float: right; color: #507299;">
+						Comment
+					</div>
+				</div>
+
+				<div class="center_post">
+					<div class="center_post_header">
+						Some header
+					</div>
+					<div class="spacer"></div>
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+					<div class="spacer"></div>
+					<div style="float: left; color: #507299;">
+						Like
+					</div>
+					<div style="float: right; color: #507299;">
+						Comment
+					</div>
+				</div>
+				
+				<div class="center_post">
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+					<div class="spacer"></div>
+					<div style="float: left; color: #507299;">
+						Like
+					</div>
+					<div style="float: right; color: #507299;">
+						Comment
+					</div>
+				</div>
+				
+				<div class="center_post">
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+					<div class="spacer"></div>
+					<div style="float: left; color: #507299;">
+						Like
+					</div>
+					<div style="float: right; color: #507299;">
+						Comment
+					</div>
+				</div>
+			</div>
+
+			<div class="right_column">
+				<div class="right_post">
+					<p>
+						Very important information!
+					</p>
+					<p>
+						Many, many very usefull and important information!
+					</p>
+				</div>
+
+				<div class="right_post">
+					<div class="right_post_header">
+						Some new header!
+					</div>
+					<p>
+						For example, some new and usefull fixed text. And many another text and more text...
+					</p>
+				</div>
+			</div>
+		</div>
+
+		<footer>
+			<span class="footer">Simple footer (text in the center).</span>
+		</footer>
+	</body>
+</html>
